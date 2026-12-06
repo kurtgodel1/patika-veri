@@ -1,0 +1,30 @@
+{
+ "updatedAt": "2026-12-06",
+ "countries": [
+  {
+   "name": "Yunanistan",
+   "loc": "Yunanistan'da",
+   "qid": "Q41",
+   "unit": "bölge",
+   "units": "bölgeler",
+   "unitOf": "bölgenin",
+   "bbox": [
+    34.7,
+    19.3,
+    41.8,
+    29.7
+   ],
+   "center": {
+    "name": "Atina",
+    "to": "Atina'ya",
+    "lat": 37.9838,
+    "lon": 23.7275
+   },
+   "code": "gr",
+   "file": "yunanistan.json",
+   "size": 2836192,
+   "builtAt": "2026-12-06",
+   "count": 8812
+  }
+ ]
+}
