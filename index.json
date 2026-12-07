@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-07",
  "countries": [
   {
    "name": "İtalya",
@@ -50,6 +50,31 @@
    "size": 2800558,
    "builtAt": "2026-12-06T21:27",
    "count": 8812
+  },
+  {
+   "name": "Mısır",
+   "loc": "Mısır'da",
+   "qid": "Q79",
+   "unit": "vilayet",
+   "units": "vilayetler",
+   "unitOf": "vilayetin",
+   "bbox": [
+    21.9,
+    24.6,
+    31.8,
+    37.0
+   ],
+   "center": {
+    "name": "Kahire",
+    "to": "Kahire'ye",
+    "lat": 30.0444,
+    "lon": 31.2357
+   },
+   "code": "eg",
+   "file": "misir.json",
+   "size": 641226,
+   "builtAt": "2026-12-07T21:47",
+   "count": 2110
   }
  ]
 }

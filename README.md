@@ -3,7 +3,7 @@
 Patika gezi eklentisinin ülke paketleri. Eklenti bir ülke seçildiğinde buradaki JSON dosyasını bir kez indirir.
 
 - `index.json`: mevcut ülkeler, dosya adları, boyutları ve derlenme tarihleri
-- `italya.json`, `yunanistan.json`: yerler (tarihi yapılar, müzeler, ören yerleri, doğa, plajlar, parklar, kamp alanları…)
+- `italya.json`, `yunanistan.json`, `misir.json`: yerler (tarihi yapılar, müzeler, ören yerleri, doğa, plajlar, parklar, kamp alanları…)
 
 Paketler `scripts/build_pack.py` ile üretilir.
 
